@@ -1,3 +1,5 @@
+
+
 # 外卖小程序
 
 ## 技术栈 
@@ -22,9 +24,9 @@
 
 git clone git@github.com:youmengme/coupons.git
 yarn 
-# if 你要使用开发环境实现修改代码热更新
+# 开发环境（支持代码热更新）
 yarn dev:weapp
-# else 你只想打个包
+# else 仅打包编译
 yarn build:weapp
 
 # 使用微信开发者工具 导入小程序 选择你clone下来的文件夹下的dist目录 
